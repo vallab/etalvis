@@ -1,0 +1,24 @@
+# graphify generated output (rebuild any time with /graphify .)
+graphify-out/
+raw/
+.graphify_*.json
+.graphify_*.txt
+
+# Obsidian local/workspace state (keep app.json + graph.json, ignore the rest)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor / env
+.vscode/
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
