@@ -1,0 +1,15 @@
+{
+  "// note": "Rename to .mcp.json (or merge in) to share MCP servers with the team. Env vars expand as ${VAR}. Docs: https://code.claude.com/docs/en/mcp",
+  "mcpServers": {
+    "filesystem-example": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "${CLAUDE_PROJECT_DIR}"]
+    },
+    "http-example": {
+      "type": "http",
+      "url": "https://example.com/mcp",
+      "headers": { "Authorization": "Bearer ${MY_TOKEN}" }
+    }
+  }
+}

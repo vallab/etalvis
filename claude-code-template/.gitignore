@@ -1,0 +1,15 @@
+# Claude Code personal/local config (project settings.json IS committed)
+.claude/settings.local.json
+.claude/agent-memory-local/
+
+# Secrets
+.env
+.env.*
+secrets/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

@@ -1,5 +1,7 @@
 # Welcome
 
+**Version:** v0.1 · 2026-06-27 13:17
+
 This folder is the [[index|home]] of your project's Obsidian vault. Drop notes, ideas, papers, and screenshots here — Obsidian links them into a graph, and `/graphify` builds a deeper knowledge graph across the whole repo.
 
 ## Try it
